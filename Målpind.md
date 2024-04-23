@@ -1,0 +1,1 @@
+![Målpind](https://github.com/MrSa2660/Studieteknik/blob/main/1.PNG)
