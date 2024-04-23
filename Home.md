@@ -1,6 +1,6 @@
 # Studieteknik
 
-[Se målpind](https://github.com/MrSa2660/Studieteknik/blob/main/Målpind.PNG)
+[Se målpind](https://github.com/MrSa2660/Studieteknik/wiki/M%C3%A5lpind)
 
 ### Markdown: [Tutorial](https://www.markdowntutorial.com/)
 * [Italic bold](https://github.com/MrSa2660/Studieteknik/blob/main/1.PNG)
