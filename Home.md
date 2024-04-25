@@ -13,3 +13,12 @@
 * [Paragraphs](https://github.com/MrSa2660/Studieteknik/blob/main/7.PNG)
 
 [My board](https://github.com/users/MrSa2660/projects/1)
+
+Softwareudviklingsmodeller: 
+
+* Øvelse 1
+  * Scenario 1 (Agile) 
+  * Scenario 2 (vandfald modellen)
+  * Scenario 3 (Agile)
+
+* Øvelse 2
