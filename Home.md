@@ -17,8 +17,10 @@
 Softwareudviklingsmodeller: 
 
 * Øvelse 1
-  * Scenario 1 (Agile) 
-  * Scenario 2 (vandfald modellen)
-  * Scenario 3 (Agile)
+  * Scenario 1 (Agile)  
+  * Scenario 2 (vandfald modellen)  
+    * Da spillet skal udvikles helt op før de vil kunne sælge det så de har et produkt klar til at kunne sælge uden at det er halvt færdigt  
+  * Scenario 3 (Agile)  
+    * Da firmaet har adgang til at kunne lave som de har løst til og kan teste det i en lille befolknings gruppe uden at lave det hele simpelt. hvor de skal selv kunne gøre det med instruks  
 
 * Øvelse 2
