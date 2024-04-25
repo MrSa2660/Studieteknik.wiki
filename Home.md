@@ -17,7 +17,8 @@
 Softwareudviklingsmodeller: 
 
 * Øvelse 1
-  * Scenario 1 (Agile)  
+  * Scenario 1 (Vandfald)  
+    * Da der er kun en enkelt person så vil det være bedre at lave hele produktet, da det er internt. man kan også gøre det agile, men det vil bare være lettere at gøre det hele i et styk.
   * Scenario 2 (vandfald modellen)  
     * Da spillet skal udvikles helt op før de vil kunne sælge det så de har et produkt klar til at kunne sælge uden at det er halvt færdigt  
   * Scenario 3 (Agile)  
