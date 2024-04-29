@@ -34,4 +34,6 @@ Backlog:
 * [Sprint board](https://github.com/users/MrSa2660/projects/2)
 
 User Stories(Database):
-* Som en administrator, ønsker jeg at installere sql på en server Således jeg kan indsætte data og opholde data for senere brug.  
+* Som en administrator, ønsker jeg at installere sql på en server Således jeg kan indsætte data og opholde data for senere brug.
+* Jeg installere windows-2022 server operativ system på en server, hvor jeg således køber windows-activation for all brug. 
+* Download sql server manager og sql server service og executor dem begge to. Hvor det er færdig installeret.
