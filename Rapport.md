@@ -5,4 +5,4 @@
 * **JerestildeltopgaveI udviklingsprocessen** - Afprøvning  
 * **Use case** - Brugervejledningogeksempel  
 * **Mockup** - Bilag:afprøvningsdata, programtekst, skærmbillederoglignende  
-* **Hvisprototype udskiftesmed rigtigkodeimplementeretmed Visual Studio IDE ellerCode.** - Visual Studio IDE
+* **Hvis prototype udskiftesmed rigtig kode implementeret med Visual Studio IDE eller Code.** - Bilag
