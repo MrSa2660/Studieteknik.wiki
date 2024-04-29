@@ -31,7 +31,7 @@ Softwareudviklingsmodeller:
 Backlog:
 
 * [Produkt backlog](https://github.com/MrSa2660/Studieteknik/blob/main/image.png)
-* Sprint board
+* [Sprint board](https://github.com/users/MrSa2660/projects/2)
 
 User Stories(Database):
 * 
