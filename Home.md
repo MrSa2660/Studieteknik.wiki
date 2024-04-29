@@ -34,6 +34,4 @@ Backlog:
 * [Sprint board](https://github.com/users/MrSa2660/projects/2)
 
 User Stories(Database):
-* Som en administrator 
-* Ønsker jeg at installere sql på en server
-* Således jeg kan indsætte data og opholde data for senere brug
+* Som en administrator, ønsker jeg at installere sql på en server Således jeg kan indsætte data og opholde data for senere brug.  
