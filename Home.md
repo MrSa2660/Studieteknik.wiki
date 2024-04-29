@@ -34,4 +34,4 @@ Backlog:
 * [Sprint board](https://github.com/users/MrSa2660/projects/2)
 
 User Stories(Database):
-* 
+* Installere sql til en server, så vi kan indsætte data og opholde data.
