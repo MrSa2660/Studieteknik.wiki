@@ -25,3 +25,13 @@ Softwareudviklingsmodeller:
     * Da firmaet har adgang til at kunne lave som de har løst til og kan teste det i en lille befolknings gruppe uden at lave det hele simpelt. hvor de skal selv kunne gøre det med instruks  
 
 * Øvelse 2
+
+
+
+Backlog:
+
+* Produkt backlog
+* Sprint board
+
+User Stories:
+* 
