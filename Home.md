@@ -14,7 +14,7 @@
 
 [My board](https://github.com/users/MrSa2660/projects/1)
 
-Softwareudviklingsmodeller: 
+# Softwareudviklingsmodeller: 
 
 * Øvelse 1
   * Scenario 1 (Vandfald)  
@@ -28,10 +28,14 @@ Softwareudviklingsmodeller:
 
 
 
-Backlog:
+# Backlog:
 
 * [Produkt backlog](https://github.com/MrSa2660/Studieteknik/blob/main/image.png)
 * [Sprint board](https://github.com/users/MrSa2660/projects/2)
 
 User Stories(Database):
 * Jeg Downloader sql til serveren og executor det. Hvor jeg så venter til det er færdig installeret.  
+
+# Rapportskrivning:
+* [Forside](https://github.com/MrSa2660/Studieteknik/wiki/Forside)
+* [Rapport](https://github.com/MrSa2660/Studieteknik/wiki/Rapport)
