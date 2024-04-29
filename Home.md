@@ -2,7 +2,7 @@
 
 [Se målpind](https://github.com/MrSa2660/Studieteknik/wiki/M%C3%A5lpind)
 
-### Markdown: [Tutorial](https://www.markdowntutorial.com/)
+## Markdown: [Tutorial](https://www.markdowntutorial.com/)
 * [Italic bold](https://github.com/MrSa2660/Studieteknik/blob/main/1.PNG)
 * [Headers](https://github.com/MrSa2660/Studieteknik/blob/main/2.PNG)
 * [Links](https://github.com/MrSa2660/Studieteknik/blob/main/3.PNG)
@@ -33,7 +33,7 @@
 * [Produkt backlog](https://github.com/MrSa2660/Studieteknik/blob/main/image.png)
 * [Sprint board](https://github.com/users/MrSa2660/projects/2)
 
-User Stories(Database):
+###User Stories(Database):
 * Jeg Downloader sql til serveren og executor det. Hvor jeg så venter til det er færdig installeret.  
 
 ## Rapportskrivning:
