@@ -1,8 +1,8 @@
 # Øvelse 1
-
-* **Krav frakunden** - Forordogindledning  
-* **Produktbacklog** - Tekniskbeskrivelseafprogrammet  
-* **JerestildeltopgaveI udviklingsprocessen** - Afprøvning  
-* **Use case** - Brugervejledningogeksempel  
-* **Mockup** - Bilag:afprøvningsdata, programtekst, skærmbillederoglignende  
+* **Indledning** 
+* **Krav frakunden** - Problemstilling og baggrund  
+* **Produkt backlog** - Teknisk beskrivelse af programmet  
+* **Jeres tildelt opgave I udviklingsprocessen** - Afprøvning  
+* **Use case** - Brugervejledning og eksempel  
+* **Mockup** - Bilag
 * **Hvis prototype udskiftesmed rigtig kode implementeret med Visual Studio IDE eller Code.** - Bilag
