@@ -1,5 +1,5 @@
 # Øvelse 1
-* **Indledning** 
+# **Indledning** 
 * **Krav frakunden** - Problemstilling og baggrund  
 * **Produkt backlog** - Teknisk beskrivelse af programmet  
 * **Jeres tildelt opgave I udviklingsprocessen** - Afprøvning  
