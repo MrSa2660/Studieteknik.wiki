@@ -30,8 +30,8 @@ Softwareudviklingsmodeller:
 
 Backlog:
 
-* Produkt backlog
+* [Produkt backlog](https://github.com/MrSa2660/Studieteknik/blob/main/image.png)
 * Sprint board
 
-User Stories:
+User Stories(Database):
 * 
